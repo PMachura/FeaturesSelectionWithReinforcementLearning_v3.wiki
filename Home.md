@@ -1,1 +1,1 @@
-Main class: machura.przemyslaw.featuresselectionwithrl.experiment.ExperimentExecutor.java;
+Main class: machura.przemyslaw.featuresselectionwithrl.experiment.ExperimentExecutor.java
